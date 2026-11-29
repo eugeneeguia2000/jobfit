@@ -1,0 +1,29 @@
+ALEX RIVERA (SYNTHETIC SAMPLE - NOT A REAL PERSON)
+Data Analyst | Quezon City, Philippines | alex.rivera@example.com
+
+SUMMARY
+Data analyst with 4 years of experience in data analysis and reporting for retail and e-commerce teams.
+
+SKILLS
+Python (pandas, NumPy), SQL, PostgreSQL, Tableau, Microsoft Excel, Git
+Familiar with Docker
+
+EXPERIENCE
+Data Analyst, Sample Retail Co. (fictional) | 2022 - Present
+- Built 12 Tableau dashboards used by regional sales managers.
+- Wrote SQL queries against PostgreSQL to automate weekly sales reports.
+- Ran A/B tests on checkout page layouts with the product team.
+- Presented findings to non-technical stakeholders in monthly business reviews.
+
+Junior Analyst, Example Logistics Inc. (fictional) | 2020 - 2022
+- Cleaned and merged shipment data in Python with pandas.
+- Maintained Excel reports for the operations team.
+
+EDUCATION
+B.S. in Statistics, Sample State University (fictional), 2020
+
+CERTIFICATIONS
+Google Data Analytics Certificate (sample)
+
+INTERESTS
+Learning Apache Airflow, chess

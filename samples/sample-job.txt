@@ -1,0 +1,23 @@
+Data Analyst (Synthetic Sample Posting)
+Example Analytics Corp. (fictional) - Manila, hybrid
+
+About the role
+You will turn sales and operations data into clear reports for business teams.
+
+Responsibilities
+- Build and maintain dashboards for sales leadership
+- Partner with product managers on experiments
+
+Requirements
+- 3+ years of experience in data analysis
+- Strong SQL skills
+- Proficiency in Python or R
+- Experience with Tableau or Power BI
+- Bachelor's degree in Statistics, Computer Science, or a related field
+- Excellent communication skills with non-technical stakeholders
+
+Preferred qualifications
+- Experience with Apache Airflow
+- Familiarity with AWS or Google Cloud
+- Experience running A/B tests
+- Docker experience is a plus
